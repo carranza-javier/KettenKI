@@ -1,0 +1,22 @@
+{
+    "event_id": "47017c67-9b6c-4985-b137-7ae7c01f1445",
+    "event_type": "LogisticsDisruption",
+    "timestamp": "2026-01-05T12:15:00Z",
+    "affected_goods": [
+        "Headphones"
+    ],
+    "locations": [
+        "Border near Munich"
+    ],
+    "urgency": "Critical",
+    "risk_score": 90,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Notify Munich DC",
+        "Reroute other shipments if possible",
+        "Keep client updated"
+    ],
+    "confidence_score": 0.92,
+    "summary": "Truck carrying 2,000 boxes of headphones stuck at border, affecting Munich DC.",
+    "additional_notes": "Check border status hourly."
+}

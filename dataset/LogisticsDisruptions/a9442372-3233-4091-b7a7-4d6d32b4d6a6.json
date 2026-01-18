@@ -1,0 +1,22 @@
+{
+    "event_id": "a9442372-3233-4091-b7a7-4d6d32b4d6a6",
+    "event_type": "LogisticsDisruption",
+    "timestamp": "2026-01-05T12:00:00Z",
+    "affected_goods": [
+        "Winter jackets"
+    ],
+    "locations": [
+        "Berlin"
+    ],
+    "urgency": "High",
+    "risk_score": 75,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Reroute shipment if possible",
+        "Notify Berlin DC",
+        "Update customers on delay"
+    ],
+    "confidence_score": 0.95,
+    "summary": "Shipment of 500 winter jackets delayed 3 days due to customs inspection.",
+    "additional_notes": "Monitor customs updates for faster clearance."
+}

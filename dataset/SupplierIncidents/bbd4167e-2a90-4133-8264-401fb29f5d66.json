@@ -1,0 +1,22 @@
+{
+    "event_id": "bbd4167e-2a90-4133-8264-401fb29f5d66",
+    "event_type": "SupplierIncident",
+    "timestamp": "2026-01-05T14:15:00Z",
+    "affected_goods": [
+        "Desk lamps"
+    ],
+    "locations": [
+        "France production line"
+    ],
+    "urgency": "High",
+    "risk_score": 85,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Find alternative production line",
+        "Notify logistics team",
+        "Adjust delivery schedule"
+    ],
+    "confidence_score": 0.9,
+    "summary": "Production line failure delays 1,000 desk lamps; alternative sourcing required.",
+    "additional_notes": "Consider overtime to catch up."
+}

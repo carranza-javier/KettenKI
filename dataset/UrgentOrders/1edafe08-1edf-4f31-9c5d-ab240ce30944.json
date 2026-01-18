@@ -1,0 +1,22 @@
+{
+    "event_id": "1edafe08-1edf-4f31-9c5d-ab240ce30944",
+    "event_type": "UrgentOrder",
+    "timestamp": "2026-01-05T15:30:00Z",
+    "affected_goods": [
+        "Laptops"
+    ],
+    "locations": [
+        "Main distribution center"
+    ],
+    "urgency": "High",
+    "risk_score": 85,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Prioritize picking",
+        "Arrange same-day courier",
+        "Notify account manager"
+    ],
+    "confidence_score": 0.9,
+    "summary": "VIP client requires same-day laptop shipment for executive meeting.",
+    "additional_notes": "High reputational impact if not fulfilled."
+}

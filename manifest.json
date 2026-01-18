@@ -1,0 +1,134 @@
+[
+    {
+        "event_id": "1306a2e0-2a34-44e6-a71f-64e0dc7f45a7",
+        "event_type": "LogisticsDisruption",
+        "file_path": "dataset/LogisticsDisruptions/1306a2e0-2a34-44e6-a71f-64e0dc7f45a7.json",
+        "human_input_summary": "Heavy snow delays 2-day transport of electronic components to Basel warehouse.…"
+    },
+    {
+        "event_id": "47017c67-9b6c-4985-b137-7ae7c01f1445",
+        "event_type": "LogisticsDisruption",
+        "file_path": "dataset/LogisticsDisruptions/47017c67-9b6c-4985-b137-7ae7c01f1445.json",
+        "human_input_summary": "Truck carrying 2,000 boxes of headphones stuck at border, affecting Munich DC.…"
+    },
+    {
+        "event_id": "6c38e9d7-0fc1-4424-971b-efb75f91b09b",
+        "event_type": "LogisticsDisruption",
+        "file_path": "dataset/LogisticsDisruptions/6c38e9d7-0fc1-4424-971b-efb75f91b09b.json",
+        "human_input_summary": "Sea freight delay affecting 800 yoga mats.…"
+    },
+    {
+        "event_id": "951a2a9d-9c9d-4000-8703-e627d512fd8c",
+        "event_type": "LogisticsDisruption",
+        "file_path": "dataset/LogisticsDisruptions/951a2a9d-9c9d-4000-8703-e627d512fd8c.json",
+        "human_input_summary": "Train carrying kitchen appliances delayed between Munich and Vienna; minor impact expected.…"
+    },
+    {
+        "event_id": "a9442372-3233-4091-b7a7-4d6d32b4d6a6",
+        "event_type": "LogisticsDisruption",
+        "file_path": "dataset/LogisticsDisruptions/a9442372-3233-4091-b7a7-4d6d32b4d6a6.json",
+        "human_input_summary": "Shipment of 500 winter jackets delayed 3 days due to customs inspection.…"
+    },
+    {
+        "event_id": "c330b8ce-6d66-4dd0-b26b-81604cc7d296",
+        "event_type": "LogisticsDisruption",
+        "file_path": "dataset/LogisticsDisruptions/c330b8ce-6d66-4dd0-b26b-81604cc7d296.json",
+        "human_input_summary": "Port congestion delays shipment of furniture and lighting equipment.…"
+    },
+    {
+        "event_id": "dd75d97c-e8a8-498c-876c-e3b03e1c54c2",
+        "event_type": "LogisticsDisruption",
+        "file_path": "dataset/LogisticsDisruptions/dd75d97c-e8a8-498c-876c-e3b03e1c54c2.json",
+        "human_input_summary": "Input is too vague to process automatically; human intervention required to determine affected goods…"
+    },
+    {
+        "event_id": "24511deb-20a8-45c5-ae83-0e8f9cff0e94",
+        "event_type": "Rerouting",
+        "file_path": "dataset/Rerouting/24511deb-20a8-45c5-ae83-0e8f9cff0e94.json",
+        "human_input_summary": "Port strike in Rotterdam requires rerouting shipment to Antwerp.…"
+    },
+    {
+        "event_id": "9b1375ae-580d-4453-b622-88d84a0dc16e",
+        "event_type": "Rerouting",
+        "file_path": "dataset/Rerouting/9b1375ae-580d-4453-b622-88d84a0dc16e.json",
+        "human_input_summary": "Snowstorm grounds flights in Frankfurt, requiring rerouting via Munich.…"
+    },
+    {
+        "event_id": "9f960cfa-8b5a-4b63-b541-81464f027239",
+        "event_type": "Rerouting",
+        "file_path": "dataset/Rerouting/9f960cfa-8b5a-4b63-b541-81464f027239.json",
+        "human_input_summary": "Input too vague to process automatically; human intervention required.…"
+    },
+    {
+        "event_id": "e445e0a7-de74-4647-8dab-aa4d4ba5b723",
+        "event_type": "Rerouting",
+        "file_path": "dataset/Rerouting/e445e0a7-de74-4647-8dab-aa4d4ba5b723.json",
+        "human_input_summary": "Customs delays in Hamburg lead to rerouting to Bremerhaven.…"
+    },
+    {
+        "event_id": "1864e468-f141-4875-b58a-fe1afe0e0b0b",
+        "event_type": "SupplierIncident",
+        "file_path": "dataset/SupplierIncidents/1864e468-f141-4875-b58a-fe1afe0e0b0b.json",
+        "human_input_summary": "Packaging supplier out of stock; minor delay expected for smart watches.…"
+    },
+    {
+        "event_id": "51455def-f636-4d0c-9563-95a317675e9d",
+        "event_type": "SupplierIncident",
+        "file_path": "dataset/SupplierIncidents/51455def-f636-4d0c-9563-95a317675e9d.json",
+        "human_input_summary": "Supplier delays shipment of jackets; Milan warehouse requires partial replacement.…"
+    },
+    {
+        "event_id": "9f7e9be9-f9b3-4701-a3f2-cf714116f255",
+        "event_type": "SupplierIncident",
+        "file_path": "dataset/SupplierIncidents/9f7e9be9-f9b3-4701-a3f2-cf714116f255.json",
+        "human_input_summary": "Supplier factory fire delays 30% of yoga mats; urgent alternative sourcing needed.…"
+    },
+    {
+        "event_id": "a4ab1761-7a39-4a47-8201-c64b6f01e7e8",
+        "event_type": "SupplierIncident",
+        "file_path": "dataset/SupplierIncidents/a4ab1761-7a39-4a47-8201-c64b6f01e7e8.json",
+        "human_input_summary": "Supplier reports potential delay in lamp production; insufficient info for automatic processing.…"
+    },
+    {
+        "event_id": "b47a3dd1-c75c-4df2-bd71-e61499589768",
+        "event_type": "SupplierIncident",
+        "file_path": "dataset/SupplierIncidents/b47a3dd1-c75c-4df2-bd71-e61499589768.json",
+        "human_input_summary": "500 headphones cannot be delivered due to chip shortage.…"
+    },
+    {
+        "event_id": "bbd4167e-2a90-4133-8264-401fb29f5d66",
+        "event_type": "SupplierIncident",
+        "file_path": "dataset/SupplierIncidents/bbd4167e-2a90-4133-8264-401fb29f5d66.json",
+        "human_input_summary": "Production line failure delays 1,000 desk lamps; alternative sourcing required.…"
+    },
+    {
+        "event_id": "1edafe08-1edf-4f31-9c5d-ab240ce30944",
+        "event_type": "UrgentOrder",
+        "file_path": "dataset/UrgentOrders/1edafe08-1edf-4f31-9c5d-ab240ce30944.json",
+        "human_input_summary": "VIP client requires same-day laptop shipment for executive meeting.…"
+    },
+    {
+        "event_id": "4afa849d-aa9b-42bb-8b18-b78f0f778929",
+        "event_type": "UrgentOrder",
+        "file_path": "dataset/UrgentOrders/4afa849d-aa9b-42bb-8b18-b78f0f778929.json",
+        "human_input_summary": "Retail store faces stockout of winter boots requiring urgent restock.…"
+    },
+    {
+        "event_id": "69a890ab-4c5c-44a7-8562-db99d8ca9014",
+        "event_type": "UrgentOrder",
+        "file_path": "dataset/UrgentOrders/69a890ab-4c5c-44a7-8562-db99d8ca9014.json",
+        "human_input_summary": "Hospital urgently requires medical gloves within 24 hours due to stockout.…"
+    },
+    {
+        "event_id": "753b9b00-cd1a-4e51-83d4-81b1211bf766",
+        "event_type": "UrgentOrder",
+        "file_path": "dataset/UrgentOrders/753b9b00-cd1a-4e51-83d4-81b1211bf766.json",
+        "human_input_summary": "Input incomplete; human intervention required to determine what packages and locations are involved.…"
+    },
+    {
+        "event_id": "e1870112-a228-4f97-82ba-efd8af360aa5",
+        "event_type": "UrgentOrder",
+        "file_path": "dataset/UrgentOrders/e1870112-a228-4f97-82ba-efd8af360aa5.json",
+        "human_input_summary": "Urgent replenishment needed to support weekend promotion.…"
+    }
+]

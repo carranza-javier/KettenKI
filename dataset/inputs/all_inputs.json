@@ -1,0 +1,32 @@
+{
+  "LogisticsDisruptions": [
+    "Shipment of 500 winter jackets to Berlin delayed 3 days due to customs inspection.",
+    "Truck carrying 2,000 boxes of headphones stuck at border; Munich DC will be affected.",
+    "Port congestion in Rotterdam delays containers with furniture and lighting equipment.",
+    "Heavy snow in Zurich causes 2-day delay for electronic components to Basel warehouse.",
+    "Sea freight from Hamburg delayed; 800 yoga mats affected.",
+    "Train carrying kitchen appliances delayed between Munich and Vienna; rerouting needed.",
+    "Containers stuck somewhere near the port – check everything ASAP."
+  ],
+  "SupplierIncidents": [
+    "Supplier in Turkey reports factory fire; 30% of yoga mats will be delayed.",
+    "Electronics supplier cannot deliver 500 headphones due to chip shortage.",
+    "Supplier in Poland delays shipments of jackets; Milan warehouse needs partial replacement.",
+    "Production line failure in France delays 1,000 desk lamps; alternative sourcing required.",
+    "Packaging supplier out of stock; delivery of 200 units of smart watches delayed.",
+    "Factory might be delayed on lamps, not sure yet – urgent."
+  ],
+  "Rerouting": [
+    "Port strike in Rotterdam forces rerouting of container shipment to Antwerp.",
+    "Severe snowstorm grounds flights in Frankfurt; air freight must be rerouted via Munich.",
+    "Customs backlog in Hamburg delays clearance; shipment redirected to Bremerhaven.",
+    "Shipment needs rerouting ASAP, not sure where"
+  ],
+  "UrgentOrders": [
+    "Hospital requests emergency delivery of medical gloves within 24 hours due to stockout.",
+    "Marketing needs 2,000 coffee machines replenished before weekend promotion.",
+    "VIP client requests same-day shipment of 50 laptops for executive meeting.",
+    "Retail store reports complete stockout of winter boots; requests urgent restock.",
+    "Need some headphones moved somewhere, ASAP!!! ."
+  ]
+}

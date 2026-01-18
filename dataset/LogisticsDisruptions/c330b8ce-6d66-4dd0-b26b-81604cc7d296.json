@@ -1,0 +1,23 @@
+{
+    "event_id": "c330b8ce-6d66-4dd0-b26b-81604cc7d296",
+    "event_type": "LogisticsDisruption",
+    "timestamp": "2026-01-05T12:30:00Z",
+    "affected_goods": [
+        "Furniture",
+        "Lighting equipment"
+    ],
+    "locations": [
+        "Rotterdam port"
+    ],
+    "urgency": "Medium",
+    "risk_score": 50,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Monitor port updates",
+        "Consider alternate ports",
+        "Notify DCs"
+    ],
+    "confidence_score": 0.85,
+    "summary": "Port congestion delays shipment of furniture and lighting equipment.",
+    "additional_notes": "No immediate rerouting required yet; situation evolving."
+}

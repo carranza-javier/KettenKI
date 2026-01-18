@@ -1,0 +1,22 @@
+{
+    "event_id": "6c38e9d7-0fc1-4424-971b-efb75f91b09b",
+    "event_type": "LogisticsDisruption",
+    "timestamp": "2026-01-05T13:00:00Z",
+    "affected_goods": [
+        "Yoga mats"
+    ],
+    "locations": [
+        "Hamburg port"
+    ],
+    "urgency": "High",
+    "risk_score": 65,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Contact shipping company for ETA",
+        "Notify warehouse team",
+        "Prepare buffer stock if possible"
+    ],
+    "confidence_score": 0.9,
+    "summary": "Sea freight delay affecting 800 yoga mats.",
+    "additional_notes": "Monitor port congestion updates."
+}

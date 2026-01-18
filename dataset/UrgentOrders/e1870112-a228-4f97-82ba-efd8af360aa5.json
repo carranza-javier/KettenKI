@@ -1,0 +1,22 @@
+{
+    "event_id": "e1870112-a228-4f97-82ba-efd8af360aa5",
+    "event_type": "UrgentOrder",
+    "timestamp": "2026-01-05T15:15:00Z",
+    "affected_goods": [
+        "Coffee machines"
+    ],
+    "locations": [
+        "Retail distribution center"
+    ],
+    "urgency": "High",
+    "risk_score": 75,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Expedite replenishment",
+        "Confirm stock availability",
+        "Coordinate with marketing"
+    ],
+    "confidence_score": 0.88,
+    "summary": "Urgent replenishment needed to support weekend promotion.",
+    "additional_notes": "Delay could impact sales targets."
+}

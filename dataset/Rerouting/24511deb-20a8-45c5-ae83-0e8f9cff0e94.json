@@ -1,0 +1,23 @@
+{
+    "event_id": "24511deb-20a8-45c5-ae83-0e8f9cff0e94",
+    "event_type": "Rerouting",
+    "timestamp": "2026-01-05T16:00:00Z",
+    "affected_goods": [
+        "Mixed container goods"
+    ],
+    "locations": [
+        "Rotterdam port",
+        "Antwerp port"
+    ],
+    "urgency": "High",
+    "risk_score": 85,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Reroute shipment to Antwerp",
+        "Notify customs broker",
+        "Update delivery ETA"
+    ],
+    "confidence_score": 0.9,
+    "summary": "Port strike in Rotterdam requires rerouting shipment to Antwerp.",
+    "additional_notes": "Potential congestion at alternative port."
+}

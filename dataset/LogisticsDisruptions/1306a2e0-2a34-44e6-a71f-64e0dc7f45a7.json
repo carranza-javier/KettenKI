@@ -1,0 +1,23 @@
+{
+    "event_id": "1306a2e0-2a34-44e6-a71f-64e0dc7f45a7",
+    "event_type": "LogisticsDisruption",
+    "timestamp": "2026-01-05T12:45:00Z",
+    "affected_goods": [
+        "Electronic components"
+    ],
+    "locations": [
+        "Zurich",
+        "Basel warehouse"
+    ],
+    "urgency": "Medium",
+    "risk_score": 40,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Monitor road conditions",
+        "Delay shipments accordingly",
+        "Notify Basel warehouse"
+    ],
+    "confidence_score": 0.8,
+    "summary": "Heavy snow delays 2-day transport of electronic components to Basel warehouse.",
+    "additional_notes": "Keep clients informed of possible delays."
+}

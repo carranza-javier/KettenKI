@@ -1,0 +1,23 @@
+{
+    "event_id": "e445e0a7-de74-4647-8dab-aa4d4ba5b723",
+    "event_type": "Rerouting",
+    "timestamp": "2026-01-05T16:30:00Z",
+    "affected_goods": [
+        "Furniture"
+    ],
+    "locations": [
+        "Hamburg port",
+        "Bremerhaven port"
+    ],
+    "urgency": "Medium",
+    "risk_score": 65,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Redirect shipment to Bremerhaven",
+        "Coordinate with customs",
+        "Update delivery plans"
+    ],
+    "confidence_score": 0.85,
+    "summary": "Customs delays in Hamburg lead to rerouting to Bremerhaven.",
+    "additional_notes": "Additional transport costs may apply."
+}

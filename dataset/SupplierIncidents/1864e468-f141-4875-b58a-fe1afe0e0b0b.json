@@ -1,0 +1,21 @@
+{
+    "event_id": "1864e468-f141-4875-b58a-fe1afe0e0b0b",
+    "event_type": "SupplierIncident",
+    "timestamp": "2026-01-05T14:30:00Z",
+    "affected_goods": [
+        "Smart watches"
+    ],
+    "locations": [
+        "Packaging supplier warehouse"
+    ],
+    "urgency": "Low",
+    "risk_score": 30,
+    "estimated_business_impact": "Low",
+    "recommended_actions": [
+        "Check alternative packaging options",
+        "Notify logistics team"
+    ],
+    "confidence_score": 0.7,
+    "summary": "Packaging supplier out of stock; minor delay expected for smart watches.",
+    "additional_notes": "Human intervention may be needed if stock does not arrive."
+}

@@ -1,0 +1,21 @@
+{
+    "event_id": "4afa849d-aa9b-42bb-8b18-b78f0f778929",
+    "event_type": "UrgentOrder",
+    "timestamp": "2026-01-05T15:45:00Z",
+    "affected_goods": [
+        "Winter boots"
+    ],
+    "locations": [
+        "Retail store"
+    ],
+    "urgency": "Medium",
+    "risk_score": 65,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Schedule urgent replenishment",
+        "Check nearby warehouse stock"
+    ],
+    "confidence_score": 0.86,
+    "summary": "Retail store faces stockout of winter boots requiring urgent restock.",
+    "additional_notes": "Seasonal demand expected to remain high."
+}

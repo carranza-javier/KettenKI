@@ -1,0 +1,17 @@
+{
+    "event_id": "dd75d97c-e8a8-498c-876c-e3b03e1c54c2",
+    "event_type": "LogisticsDisruption",
+    "timestamp": "2026-01-06T10:00:00Z",
+    "affected_goods": [],
+    "locations": [],
+    "urgency": "High",
+    "risk_score": 60,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Contact sender for exact location",
+        "Do not reroute until clarification"
+    ],
+    "confidence_score": 0.2,
+    "summary": "Input is too vague to process automatically; human intervention required to determine affected goods and locations.",
+    "additional_notes": "Monitor until clarification from operations team."
+}

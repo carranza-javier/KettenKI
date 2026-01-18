@@ -1,0 +1,17 @@
+{
+    "event_id": "753b9b00-cd1a-4e51-83d4-81b1211bf766",
+    "event_type": "UrgentOrder",
+    "timestamp": "2026-01-05T23:55:57Z",
+    "affected_goods": [],
+    "locations": [],
+    "urgency": "High",
+    "risk_score": 50,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Contact client to clarify the situation",
+        "Hold any rerouting until clarification"
+    ],
+    "confidence_score": 0.1,
+    "summary": "Input incomplete; human intervention required to determine what packages and locations are involved.",
+    "additional_notes": "Cannot process automatically due to ambiguous input."
+}

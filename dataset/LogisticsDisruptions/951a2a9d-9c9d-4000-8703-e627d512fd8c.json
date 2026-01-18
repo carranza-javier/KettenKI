@@ -1,0 +1,23 @@
+{
+    "event_id": "951a2a9d-9c9d-4000-8703-e627d512fd8c",
+    "event_type": "LogisticsDisruption",
+    "timestamp": "2026-01-05T13:15:00Z",
+    "affected_goods": [
+        "Kitchen appliances"
+    ],
+    "locations": [
+        "Munich",
+        "Vienna"
+    ],
+    "urgency": "Low",
+    "risk_score": 30,
+    "estimated_business_impact": "Low",
+    "recommended_actions": [
+        "Track train progress",
+        "Inform relevant warehouses",
+        "Delay delivery if needed"
+    ],
+    "confidence_score": 0.7,
+    "summary": "Train carrying kitchen appliances delayed between Munich and Vienna; minor impact expected.",
+    "additional_notes": "No urgent action required."
+}

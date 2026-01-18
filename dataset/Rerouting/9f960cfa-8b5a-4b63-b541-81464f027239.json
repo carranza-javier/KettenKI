@@ -1,0 +1,17 @@
+{
+    "event_id": "9f960cfa-8b5a-4b63-b541-81464f027239",
+    "event_type": "Rerouting",
+    "timestamp": "2026-01-06T12:00:00Z",
+    "affected_goods": [],
+    "locations": [],
+    "urgency": "High",
+    "risk_score": 70,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Clarify exact shipment and destination",
+        "Hold rerouting until confirmed"
+    ],
+    "confidence_score": 0.2,
+    "summary": "Input too vague to process automatically; human intervention required.",
+    "additional_notes": "Monitor situation and wait for clarification from operations."
+}

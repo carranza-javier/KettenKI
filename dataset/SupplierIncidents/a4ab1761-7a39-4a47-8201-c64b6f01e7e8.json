@@ -1,0 +1,17 @@
+{
+    "event_id": "a4ab1761-7a39-4a47-8201-c64b6f01e7e8",
+    "event_type": "SupplierIncident",
+    "timestamp": "2026-01-06T11:45:00Z",
+    "affected_goods": [],
+    "locations": [],
+    "urgency": "High",
+    "risk_score": 70,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Clarify with supplier exact delays and quantities",
+        "Hold shipments until confirmed"
+    ],
+    "confidence_score": 0.2,
+    "summary": "Supplier reports potential delay in lamp production; insufficient info for automatic processing.",
+    "additional_notes": "Human intervention required to confirm details."
+}

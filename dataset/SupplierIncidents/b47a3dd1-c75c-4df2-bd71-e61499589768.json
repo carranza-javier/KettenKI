@@ -1,0 +1,22 @@
+{
+    "event_id": "b47a3dd1-c75c-4df2-bd71-e61499589768",
+    "event_type": "SupplierIncident",
+    "timestamp": "2026-01-05T13:45:00Z",
+    "affected_goods": [
+        "Headphones"
+    ],
+    "locations": [
+        "Electronics supplier warehouse"
+    ],
+    "urgency": "High",
+    "risk_score": 80,
+    "estimated_business_impact": "High",
+    "recommended_actions": [
+        "Notify logistics team",
+        "Seek alternative supplier",
+        "Inform client about potential delays"
+    ],
+    "confidence_score": 0.88,
+    "summary": "500 headphones cannot be delivered due to chip shortage.",
+    "additional_notes": "Monitor market for component availability."
+}

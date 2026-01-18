@@ -1,0 +1,22 @@
+{
+    "event_id": "69a890ab-4c5c-44a7-8562-db99d8ca9014",
+    "event_type": "UrgentOrder",
+    "timestamp": "2026-01-05T15:00:00Z",
+    "affected_goods": [
+        "Medical gloves"
+    ],
+    "locations": [
+        "Hospital warehouse"
+    ],
+    "urgency": "Critical",
+    "risk_score": 98,
+    "estimated_business_impact": "Very High",
+    "recommended_actions": [
+        "Prioritize shipment",
+        "Use express delivery",
+        "Notify warehouse team"
+    ],
+    "confidence_score": 0.92,
+    "summary": "Hospital urgently requires medical gloves within 24 hours due to stockout.",
+    "additional_notes": "Health and safety risk if delayed."
+}

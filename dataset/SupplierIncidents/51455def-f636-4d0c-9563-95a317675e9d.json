@@ -1,0 +1,23 @@
+{
+    "event_id": "51455def-f636-4d0c-9563-95a317675e9d",
+    "event_type": "SupplierIncident",
+    "timestamp": "2026-01-05T14:00:00Z",
+    "affected_goods": [
+        "Jackets"
+    ],
+    "locations": [
+        "Poland supplier warehouse",
+        "Milan warehouse"
+    ],
+    "urgency": "Medium",
+    "risk_score": 60,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Partial replacement sourcing",
+        "Notify Milan warehouse",
+        "Adjust inventory planning"
+    ],
+    "confidence_score": 0.85,
+    "summary": "Supplier delays shipment of jackets; Milan warehouse requires partial replacement.",
+    "additional_notes": "Monitor supplier for updated ETA."
+}

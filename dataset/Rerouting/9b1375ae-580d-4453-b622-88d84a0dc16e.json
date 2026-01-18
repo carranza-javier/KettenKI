@@ -1,0 +1,23 @@
+{
+    "event_id": "9b1375ae-580d-4453-b622-88d84a0dc16e",
+    "event_type": "Rerouting",
+    "timestamp": "2026-01-05T16:15:00Z",
+    "affected_goods": [
+        "Electronics"
+    ],
+    "locations": [
+        "Frankfurt airport",
+        "Munich airport"
+    ],
+    "urgency": "Medium",
+    "risk_score": 70,
+    "estimated_business_impact": "Medium",
+    "recommended_actions": [
+        "Reroute air freight via Munich",
+        "Confirm flight availability",
+        "Update stakeholders"
+    ],
+    "confidence_score": 0.87,
+    "summary": "Snowstorm grounds flights in Frankfurt, requiring rerouting via Munich.",
+    "additional_notes": "Monitor weather conditions closely."
+}
