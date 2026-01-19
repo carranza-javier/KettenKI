@@ -1,55 +1,140 @@
 # tests/test_lambda_dataset.py
 
-import os
 import json
 import requests
-from tqdm import tqdm
-import pandas as pd
+import csv
+import time
+from pathlib import Path
 
-# ---------------------------
-# Config
-# ---------------------------
-API_ENDPOINT = "https://qt47i24c0b.execute-api.eu-central-1.amazonaws.com/process-event"
-DATASET_DIR = "../dataset/"
-REFERENCE_DIR = "../dataset/references/"  # carpeta con JSON de referencia
-OUTPUT_DIR = "./results/"
+# ----------------------------
+# CONFIGURATION
+# ----------------------------
+LAMBDA_ENDPOINT = "https://qt47i24c0b.execute-api.eu-central-1.amazonaws.com/process-event"
+INPUT_JSON = Path("../dataset/inputs/all_inputs.json")
+RESULTS_JSON = Path("./results/results.json")
+RESULTS_CSV = Path("./results/results.csv")
+CONFIDENCE_THRESHOLD = 0.7  # Threshold to flag low-confidence results
 
-# Create results folder
-os.makedirs(OUTPUT_DIR, exist_ok=True)
+# Ensure results folder exists
+RESULTS_JSON.parent.mkdir(parents=True, exist_ok=True)
 
-# ---------------------------
-# Step 6.2 – Send inputs to the EP
-# ---------------------------
+# ----------------------------
+# LOAD INPUTS
+# ----------------------------
+with INPUT_JSON.open("r", encoding="utf-8") as f:
+    inputs = json.load(f)
 
-for event_type_folder in os.listdir(DATASET_DIR):
-    folder_path = os.path.join(DATASET_DIR, event_type_folder)
-    
-    # Ignore files when they're not folders
-    if not os.path.isdir(folder_path):
-        continue
-    
-    for file_name in tqdm(os.listdir(folder_path), desc=f"Procesando {event_type_folder}"):
-        if not file_name.endswith(".json"):
-            continue
-        
-        file_path = os.path.join(folder_path, file_name)
-        with open(file_path, "r", encoding="utf-8") as f:
-            input_data = json.load(f)
-        
-        # Call to Lambda via API
-        try:
-            response = requests.post(
-                API_ENDPOINT,
-                json={"body": json.dumps(input_data)}
-            )
-            response.raise_for_status()
-            output_data = response.json()
-        except Exception as e:
-            print(f"Error procesando {file_name}: {e}")
-            output_data = {"error": str(e)}
-        
-        # Save output
-        output_file_path = os.path.join(OUTPUT_DIR, f"{event_type_folder}_{file_name}")
-        with open(output_file_path, "w", encoding="utf-8") as f:
-            json.dump(output_data, f, ensure_ascii=False, indent=2)
+print(f"Loaded {len(inputs)} inputs from {INPUT_JSON}")
 
+# ----------------------------
+# PROCESS EACH INPUT
+# ----------------------------
+all_results = []
+start_time = time.time()
+
+for idx, item in enumerate(inputs, start=1):
+    input_id = item.get("event_id")
+    input_text = item.get("input_text")
+    expected_type = item.get("event_type")
+
+    payload = {
+        "input_text": input_text,
+        "event_id": input_id
+    }
+
+    try:
+        response = requests.post(LAMBDA_ENDPOINT, json=payload, timeout=15)
+        response.raise_for_status()
+        result = response.json()
+        result["expected_event_type"] = expected_type  # Store expected type for comparison
+
+        # Store expected type and original input
+        result["expected_event_type"] = expected_type
+        result["input_text"] = input_text
+
+        # Compute low confidence flag
+        event_data = result.get("event", {})
+        conf_score = event_data.get("confidence_score")
+        conf_score_fmt = f"{conf_score:.2f}" if conf_score is not None else "N/A"
+        result["low_confidence_flag"] = (conf_score if conf_score is not None else 0.0) < CONFIDENCE_THRESHOLD
+
+        all_results.append(result)
+
+        print(f"[{idx}/{len(inputs)}] Processed input_id {input_id} - confidence {conf_score_fmt}")
+
+    except requests.exceptions.RequestException as e:
+        print(f"[{idx}/{len(inputs)}] ERROR processing input_id {input_id}: {e}")
+        all_results.append({
+            "event_id": input_id,
+            "input_text": input_text,
+            "expected_event_type": expected_type,
+            "error": str(e),
+            "low_confidence_flag": True
+        })
+
+end_time = time.time()
+print(f"Processed {len(inputs)} inputs in {end_time - start_time:.2f} seconds.")
+
+# ----------------------------
+# SAVE RESULTS AS JSON
+# ----------------------------
+with RESULTS_JSON.open("w", encoding="utf-8") as f:
+    json.dump(all_results, f, ensure_ascii=False, indent=2)
+
+print(f"Results saved to {RESULTS_JSON}")
+
+# ----------------------------
+# SAVE SUMMARY AS CSV
+# ----------------------------
+csv_fields = [
+    "event_id",
+    "input_text",
+    "expected_event_type",
+    "event_type",
+    "urgency",
+    "confidence_score",
+    "low_confidence_flag",
+    "error"
+]
+
+with RESULTS_CSV.open("w", encoding="utf-8", newline="") as f:
+    writer = csv.DictWriter(f, fieldnames=csv_fields)
+    writer.writeheader()
+    for res in all_results:
+        event_data = res.get("event", {})  # <--- aquí accedemos al dict 'event'
+        writer.writerow({
+            "event_id": event_data.get("event_id"),
+            "input_text": res.get("input_text"),
+            "expected_event_type": res.get("expected_event_type"),
+            "event_type": event_data.get("event_type"),
+            "urgency": event_data.get("urgency"),
+            "confidence_score": event_data.get("confidence_score"),
+            "low_confidence_flag": res.get("low_confidence_flag"),
+            "error": res.get("error", "")
+        })
+
+
+print(f"CSV summary saved to {RESULTS_CSV}")
+
+# ----------------------------
+# GENERATE METRICS
+# ----------------------------
+total = len(all_results)
+low_confidence = sum(1 for r in all_results if r.get("low_confidence_flag"))
+errors = sum(1 for r in all_results if r.get("error"))
+
+event_type_distribution = {}
+for r in all_results:
+    etype = r.get("event_type", "UNKNOWN")
+    event_type_distribution[etype] = event_type_distribution.get(etype, 0) + 1
+
+avg_confidence = sum(r.get("confidence_score", 0.0) for r in all_results) / total
+
+print("\n=== SUMMARY METRICS ===")
+print(f"Total inputs processed: {total}")
+print(f"Low-confidence results: {low_confidence}")
+print(f"Errors: {errors}")
+print(f"Average confidence_score: {avg_confidence:.2f}")
+print("Event type distribution:")
+for etype, count in event_type_distribution.items():
+    print(f"  {etype}: {count}")

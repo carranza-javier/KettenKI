@@ -213,8 +213,11 @@ terraform/.terraform/
 terraform/*.tfstate
 terraform/*.tfstate.*
 terraform/terraform.tfvars
-
-# Si algún día hay terraform en otra ruta
 .terraform/
 *.tfstate
-*.tfstate.*
+*.tfstate.backup
+crash.log
+
+# Lambda package zip
+aws_lambda/lambda_package.zip
+aws_lambda/venv/

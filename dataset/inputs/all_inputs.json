@@ -1,32 +1,115 @@
-{
-  "LogisticsDisruptions": [
-    "Shipment of 500 winter jackets to Berlin delayed 3 days due to customs inspection.",
-    "Truck carrying 2,000 boxes of headphones stuck at border; Munich DC will be affected.",
-    "Port congestion in Rotterdam delays containers with furniture and lighting equipment.",
-    "Heavy snow in Zurich causes 2-day delay for electronic components to Basel warehouse.",
-    "Sea freight from Hamburg delayed; 800 yoga mats affected.",
-    "Train carrying kitchen appliances delayed between Munich and Vienna; rerouting needed.",
-    "Containers stuck somewhere near the port – check everything ASAP."
-  ],
-  "SupplierIncidents": [
-    "Supplier in Turkey reports factory fire; 30% of yoga mats will be delayed.",
-    "Electronics supplier cannot deliver 500 headphones due to chip shortage.",
-    "Supplier in Poland delays shipments of jackets; Milan warehouse needs partial replacement.",
-    "Production line failure in France delays 1,000 desk lamps; alternative sourcing required.",
-    "Packaging supplier out of stock; delivery of 200 units of smart watches delayed.",
-    "Factory might be delayed on lamps, not sure yet – urgent."
-  ],
-  "Rerouting": [
-    "Port strike in Rotterdam forces rerouting of container shipment to Antwerp.",
-    "Severe snowstorm grounds flights in Frankfurt; air freight must be rerouted via Munich.",
-    "Customs backlog in Hamburg delays clearance; shipment redirected to Bremerhaven.",
-    "Shipment needs rerouting ASAP, not sure where"
-  ],
-  "UrgentOrders": [
-    "Hospital requests emergency delivery of medical gloves within 24 hours due to stockout.",
-    "Marketing needs 2,000 coffee machines replenished before weekend promotion.",
-    "VIP client requests same-day shipment of 50 laptops for executive meeting.",
-    "Retail store reports complete stockout of winter boots; requests urgent restock.",
-    "Need some headphones moved somewhere, ASAP!!! ."
-  ]
-}
+[
+  {
+    "event_id": "a9442372-3233-4091-b7a7-4d6d32b4d6a6",
+    "event_type": "LogisticsDisruption",
+    "input_text": "Shipment of 500 winter jackets to Berlin delayed 3 days due to customs inspection."
+  },
+  {
+    "event_id": "47017c67-9b6c-4985-b137-7ae7c01f1445",
+    "event_type": "LogisticsDisruption",
+    "input_text": "Truck carrying 2,000 boxes of headphones stuck at border; Munich DC will be affected."
+  },
+  {
+    "event_id": "c330b8ce-6d66-4dd0-b26b-81604cc7d296",
+    "event_type": "LogisticsDisruption",
+    "input_text": "Port congestion in Rotterdam delays containers with furniture and lighting equipment."
+  },
+  {
+    "event_id": "1306a2e0-2a34-44e6-a71f-64e0dc7f45a7",
+    "event_type": "LogisticsDisruption",
+    "input_text": "Heavy snow in Zurich causes 2-day delay for electronic components to Basel warehouse."
+  },
+  {
+    "event_id": "6c38e9d7-0fc1-4424-971b-efb75f91b09b",
+    "event_type": "LogisticsDisruption",
+    "input_text": "Sea freight from Hamburg delayed; 800 yoga mats affected."
+  },
+  {
+    "event_id": "951a2a9d-9c9d-4000-8703-e627d512fd8c",
+    "event_type": "LogisticsDisruption",
+    "input_text": "Train carrying kitchen appliances delayed between Munich and Vienna; rerouting needed."
+  },
+  {
+    "event_id": "dd75d97c-e8a8-498c-876c-e3b03e1c54c2",
+    "event_type": "LogisticsDisruption",
+    "input_text": "Containers stuck somewhere near the port – check everything ASAP."
+  },
+
+  {
+    "event_id": "9f7e9be9-f9b3-4701-a3f2-cf714116f255",
+    "event_type": "SupplierIncident",
+    "input_text": "Supplier in Turkey reports factory fire; 30% of yoga mats will be delayed."
+  },
+  {
+    "event_id": "b47a3dd1-c75c-4df2-bd71-e61499589768",
+    "event_type": "SupplierIncident",
+    "input_text": "Electronics supplier cannot deliver 500 headphones due to chip shortage."
+  },
+  {
+    "event_id": "51455def-f636-4d0c-9563-95a317675e9d",
+    "event_type": "SupplierIncident",
+    "input_text": "Supplier in Poland delays shipments of jackets; Milan warehouse needs partial replacement."
+  },
+  {
+    "event_id": "bbd4167e-2a90-4133-8264-401fb29f5d66",
+    "event_type": "SupplierIncident",
+    "input_text": "Production line failure in France delays 1,000 desk lamps; alternative sourcing required."
+  },
+  {
+    "event_id": "1864e468-f141-4875-b58a-fe1afe0e0b0b",
+    "event_type": "SupplierIncident",
+    "input_text": "Packaging supplier out of stock; delivery of 200 units of smart watches delayed."
+  },
+  {
+    "event_id": "a4ab1761-7a39-4a47-8201-c64b6f01e7e8",
+    "event_type": "SupplierIncident",
+    "input_text": "Factory might be delayed on lamps, not sure yet – urgent."
+  },
+
+  {
+    "event_id": "24511deb-20a8-45c5-ae83-0e8f9cff0e94",
+    "event_type": "Rerouting",
+    "input_text": "Port strike in Rotterdam forces rerouting of container shipment to Antwerp."
+  },
+  {
+    "event_id": "9b1375ae-580d-4453-b622-88d84a0dc16e",
+    "event_type": "Rerouting",
+    "input_text": "Severe snowstorm grounds flights in Frankfurt; air freight must be rerouted via Munich."
+  },
+  {
+    "event_id": "e445e0a7-de74-4647-8dab-aa4d4ba5b723",
+    "event_type": "Rerouting",
+    "input_text": "Customs backlog in Hamburg delays clearance; shipment redirected to Bremerhaven."
+  },
+  {
+    "event_id": "9f960cfa-8b5a-4b63-b541-81464f027239",
+    "event_type": "Rerouting",
+    "input_text": "Shipment needs rerouting ASAP, not sure where"
+  },
+
+  {
+    "event_id": "1edafe08-1edf-4f31-9c5d-ab240ce30944",
+    "event_type": "UrgentOrder",
+    "input_text": "VIP client requests same-day shipment of 50 laptops for executive meeting."
+  },
+  {
+    "event_id": "4afa849d-aa9b-42bb-8b18-b78f0f778929",
+    "event_type": "UrgentOrder",
+    "input_text": "Retail store reports complete stockout of winter boots; requests urgent restock."
+  },
+  {
+    "event_id": "69a890ab-4c5c-44a7-8562-db99d8ca9014",
+    "event_type": "UrgentOrder",
+    "input_text": "Hospital requests emergency delivery of medical gloves within 24 hours due to stockout."
+  },
+  {
+    "event_id": "753b9b00-cd1a-4e51-83d4-81b1211bf766",
+    "event_type": "UrgentOrder",
+    "input_text": "Need some headphones moved somewhere, ASAP!!! ."
+  },
+  {
+    "event_id": "e1870112-a228-4f97-82ba-efd8af360aa5",
+    "event_type": "UrgentOrder",
+    "input_text": "Marketing needs 2,000 coffee machines replenished before weekend promotion."
+  }
+]

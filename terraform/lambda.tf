@@ -4,8 +4,10 @@ resource "aws_lambda_function" "process_event" {
   runtime       = var.lambda_runtime
   handler       = "process_event.lambda_handler"
   role          = aws_iam_role.lambda_exec_role.arn
-  filename = "../lambda_package.zip"  # Package beforehand including the prompts
-  source_code_hash = filebase64sha256("../lambda_package.zip")  # To detect changes
+
+  # Ruta al paquete Lambda, relativo al directorio terraform/
+  filename         = "../aws_lambda/lambda_package.zip"
+  source_code_hash = filebase64sha256("../aws_lambda/lambda_package.zip")
 
   environment {
     variables = {
@@ -14,6 +16,6 @@ resource "aws_lambda_function" "process_event" {
     }
   }
 
-  timeout = 30
+  timeout     = 30
   memory_size = 1024
 }

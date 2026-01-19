@@ -1,0 +1,604 @@
+[
+  {
+    "event": {
+      "event_id": "ae5277e1-0085-42e1-973e-64e0ab975915",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [
+        "winter jackets"
+      ],
+      "locations": [
+        "Berlin"
+      ],
+      "urgency": "Medium",
+      "risk_score": 50,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Monitor the customs situation and provide updates to the client",
+        "Consider alternative transportation options if the delay persists"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Shipment of 500 winter jackets to Berlin delayed 3 days due to customs inspection.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:25.870900+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2287,
+    "expected_event_type": "LogisticsDisruption",
+    "input_text": "Shipment of 500 winter jackets to Berlin delayed 3 days due to customs inspection.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "968a239b-cd54-4ebd-819e-0c692c0e2f34",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [
+        "headphones"
+      ],
+      "locations": [
+        "border",
+        "Munich DC"
+      ],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Contact border authorities to resolve issue",
+        "Notify Munich DC of incoming delay"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Truck carrying 2,000 boxes of headphones is stuck at the border, affecting the Munich distribution center.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:28.829418+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2347,
+    "expected_event_type": "LogisticsDisruption",
+    "input_text": "Truck carrying 2,000 boxes of headphones stuck at border; Munich DC will be affected.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "5b29148e-70a9-4182-a40c-db0954a97aac",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [
+        "furniture",
+        "lighting equipment"
+      ],
+      "locations": [
+        "Rotterdam"
+      ],
+      "urgency": "High",
+      "risk_score": 75,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Monitor the situation and communicate with clients about potential delays",
+        "Explore alternative transportation options if congestion persists"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Port congestion in Rotterdam is delaying shipments of furniture and lighting equipment.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:31.916692+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2143,
+    "expected_event_type": "LogisticsDisruption",
+    "input_text": "Port congestion in Rotterdam delays containers with furniture and lighting equipment.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "94218006-be3e-49b4-8f1b-595f2688528b",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [
+        "electronic components"
+      ],
+      "locations": [
+        "Zurich",
+        "Basel"
+      ],
+      "urgency": "Medium",
+      "risk_score": 60,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Monitor the situation and provide updates to affected clients",
+        "Explore alternative transportation options if the delay persists"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Heavy snow in Zurich has caused a 2-day delay for electronic components shipments to the Basel warehouse.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:34.962228+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2068,
+    "expected_event_type": "LogisticsDisruption",
+    "input_text": "Heavy snow in Zurich causes 2-day delay for electronic components to Basel warehouse.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "8dab0d7f-3650-4e79-80f4-e9663c3022bb",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [
+        "yoga mats"
+      ],
+      "locations": [
+        "Hamburg"
+      ],
+      "urgency": "High",
+      "risk_score": 75,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Contact shipping carrier to get estimated delay time",
+        "Notify affected customers of potential delays"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Sea freight shipment from Hamburg delayed, affecting 800 yoga mats.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:37.746055+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2088,
+    "expected_event_type": "LogisticsDisruption",
+    "input_text": "Sea freight from Hamburg delayed; 800 yoga mats affected.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "092bc244-8be6-4231-bff8-ec7cc701fe20",
+      "event_type": "Rerouting",
+      "affected_goods": [
+        "kitchen appliances"
+      ],
+      "locations": [
+        "Munich",
+        "Vienna"
+      ],
+      "urgency": "High",
+      "risk_score": 75,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Confirm details of delayed shipment and rerouting plan",
+        "Notify affected customers of potential delays"
+      ],
+      "confidence_score": 0.8,
+      "summary": "A train carrying kitchen appliances has been delayed between Munich and Vienna, requiring rerouting.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:40.729971+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2132,
+    "expected_event_type": "LogisticsDisruption",
+    "input_text": "Train carrying kitchen appliances delayed between Munich and Vienna; rerouting needed.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "6c11d7cd-dfe0-479d-bc13-1f963e870741",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 70,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Clarify the exact location and nature of the disruption",
+        "Assess which shipments are affected and their priority"
+      ],
+      "confidence_score": 0.3,
+      "summary": "Input is vague, lacking details on the specific location, goods affected, and nature of the disruption. Further information is needed to determine the full impact and appropriate response.",
+      "additional_notes": "Cannot process automatically due to insufficient details provided. Human intervention is required to gather more information.",
+      "timestamp": "2026-01-19T10:06:43.532019+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2230,
+    "expected_event_type": "LogisticsDisruption",
+    "input_text": "Containers stuck somewhere near the port – check everything ASAP.",
+    "low_confidence_flag": true
+  },
+  {
+    "event": {
+      "event_id": "5e92e34d-a075-4917-bfb1-ea5086d29f72",
+      "event_type": "SupplierIncident",
+      "affected_goods": [
+        "yoga mats"
+      ],
+      "locations": [
+        "Turkey"
+      ],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Confirm exact quantities and timeline with supplier",
+        "Identify alternative suppliers for yoga mats",
+        "Notify affected customers of delays"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Supplier in Turkey reports a factory fire, resulting in a 30% delay in yoga mat production.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:46.392389+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2102,
+    "expected_event_type": "SupplierIncident",
+    "input_text": "Supplier in Turkey reports factory fire; 30% of yoga mats will be delayed.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "47c13812-22a9-4918-a5fb-68b61a4acfda",
+      "event_type": "SupplierIncident",
+      "affected_goods": [
+        "headphones"
+      ],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Contact supplier to understand full impact and timeline",
+        "Identify alternative suppliers or production options",
+        "Communicate with affected customers"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Electronics supplier unable to deliver 500 headphones due to chip shortage.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:49.127611+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2045,
+    "expected_event_type": "SupplierIncident",
+    "input_text": "Electronics supplier cannot deliver 500 headphones due to chip shortage.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "b95fa40d-9442-4ae8-aef9-aeb66f446e1d",
+      "event_type": "SupplierIncident",
+      "affected_goods": [
+        "jackets"
+      ],
+      "locations": [
+        "Poland",
+        "Milan"
+      ],
+      "urgency": "High",
+      "risk_score": 75,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Contact supplier to determine extent and duration of delay",
+        "Identify alternative suppliers for partial replacement shipment to Milan",
+        "Communicate delay to affected customers"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Supplier in Poland has delayed shipments of jackets, impacting inventory at the Milan warehouse. Partial replacement shipment is needed.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:52.562983+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 3016,
+    "expected_event_type": "SupplierIncident",
+    "input_text": "Supplier in Poland delays shipments of jackets; Milan warehouse needs partial replacement.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "17b8743b-db21-4fbc-9110-5758727ffff7",
+      "event_type": "SupplierIncident",
+      "affected_goods": [
+        "desk lamps"
+      ],
+      "locations": [
+        "France"
+      ],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Identify alternative suppliers for desk lamps",
+        "Communicate delays to affected customers"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Production line failure in France has delayed 1,000 desk lamps, requiring alternative sourcing.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:54.988814+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2023,
+    "expected_event_type": "SupplierIncident",
+    "input_text": "Production line failure in France delays 1,000 desk lamps; alternative sourcing required.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "ae7d1347-ef99-4ffd-bc3e-4115e5eb3281",
+      "event_type": "SupplierIncident",
+      "affected_goods": [
+        "smart watches"
+      ],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 75,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Contact supplier to understand root cause and expected resolution time",
+        "Identify alternative suppliers or production options to mitigate impact",
+        "Communicate delay to affected customers"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Packaging supplier is out of stock, causing a delay in the delivery of 200 units of smart watches.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:06:57.997483+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2500,
+    "expected_event_type": "SupplierIncident",
+    "input_text": "Packaging supplier out of stock; delivery of 200 units of smart watches delayed.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "e3d59d3e-d332-4020-b4c2-3549b462efc4",
+      "event_type": "SupplierIncident",
+      "affected_goods": [
+        "lamps"
+      ],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 60,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Confirm exact issue and timeline with supplier",
+        "Hold outgoing orders for lamps until clarification"
+      ],
+      "confidence_score": 0.6,
+      "summary": "Potential supplier issue with lamp production, but details are unclear.",
+      "additional_notes": "Need to follow up with supplier to determine the nature and extent of the delay.",
+      "timestamp": "2026-01-19T10:07:00.353739+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 1886,
+    "expected_event_type": "SupplierIncident",
+    "input_text": "Factory might be delayed on lamps, not sure yet – urgent.",
+    "low_confidence_flag": true
+  },
+  {
+    "event": {
+      "event_id": "1ff56b3a-790f-4903-abd4-4c8a3e22f615",
+      "event_type": "Rerouting",
+      "affected_goods": [
+        "containers"
+      ],
+      "locations": [
+        "Rotterdam",
+        "Antwerp"
+      ],
+      "urgency": "High",
+      "risk_score": 75,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Notify clients of shipment delay",
+        "Coordinate with Antwerp hub to ensure timely delivery"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Port strike in Rotterdam forces rerouting of container shipment to Antwerp.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:07:02.822939+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2140,
+    "expected_event_type": "Rerouting",
+    "input_text": "Port strike in Rotterdam forces rerouting of container shipment to Antwerp.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "c6cfd286-2aab-495b-8303-29418b46b405",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [],
+      "locations": [
+        "Frankfurt",
+        "Munich"
+      ],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Reroute air freight shipments to Munich as soon as possible",
+        "Notify customers of potential delays"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Severe snowstorm has grounded flights in Frankfurt, requiring air freight to be rerouted via Munich.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:07:05.054533+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 1915,
+    "expected_event_type": "Rerouting",
+    "input_text": "Severe snowstorm grounds flights in Frankfurt; air freight must be rerouted via Munich.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "73d5e269-e430-4749-ae69-14a3d17df1a7",
+      "event_type": "LogisticsDisruption",
+      "affected_goods": [],
+      "locations": [
+        "Hamburg",
+        "Bremerhaven"
+      ],
+      "urgency": "Medium",
+      "risk_score": 60,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Monitor shipment status and delays in Bremerhaven",
+        "Communicate rerouting to affected clients"
+      ],
+      "confidence_score": 0.8,
+      "summary": "Customs backlog in Hamburg has caused a shipment to be redirected to Bremerhaven.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:07:07.520635+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2110,
+    "expected_event_type": "Rerouting",
+    "input_text": "Customs backlog in Hamburg delays clearance; shipment redirected to Bremerhaven.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "4ae189fb-060e-4d4e-b592-1a0a744d5843",
+      "event_type": "Rerouting",
+      "timestamp": "2026-01-19T10:07:09.380939+00:00",
+      "affected_goods": [],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 65,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Clarify which shipments need rerouting",
+        "Hold any rerouting until confirmed"
+      ],
+      "confidence_score": 0.2,
+      "summary": "Input too vague to process automatically; human intervention required.",
+      "additional_notes": "Do not take action until shipment details are confirmed."
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 1519,
+    "expected_event_type": "Rerouting",
+    "input_text": "Shipment needs rerouting ASAP, not sure where",
+    "low_confidence_flag": true
+  },
+  {
+    "event": {
+      "event_id": "812f4f38-85e7-4bcb-9eab-fba7697462c8",
+      "event_type": "UrgentOrder",
+      "affected_goods": [
+        "laptops"
+      ],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Confirm order details with client",
+        "Expedite shipment to meet deadline"
+      ],
+      "confidence_score": 0.9,
+      "summary": "VIP client has requested an urgent same-day shipment of 50 laptops.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:07:11.952971+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 2097,
+    "expected_event_type": "UrgentOrder",
+    "input_text": "VIP client requests same-day shipment of 50 laptops for executive meeting.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "490d06eb-f4b1-4a51-aa86-b93ba7fcb08d",
+      "event_type": "UrgentOrder",
+      "affected_goods": [
+        "winter boots"
+      ],
+      "locations": [
+        "retail store"
+      ],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Expedite delivery of winter boots to retail store",
+        "Communicate expected delivery timeline to retail store"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Retail store has a complete stockout of winter boots and is requesting urgent restock.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:07:14.042425+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 1652,
+    "expected_event_type": "UrgentOrder",
+    "input_text": "Retail store reports complete stockout of winter boots; requests urgent restock.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "9b50e9af-8efe-461d-9525-6a2cc6b7a86a",
+      "event_type": "UrgentOrder",
+      "affected_goods": [
+        "medical gloves"
+      ],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Expedite delivery of medical gloves to hospital",
+        "Coordinate with hospital to ensure on-time arrival"
+      ],
+      "confidence_score": 0.9,
+      "summary": "Hospital has requested an emergency delivery of medical gloves within 24 hours due to a stockout.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:07:16.308129+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 1567,
+    "expected_event_type": "UrgentOrder",
+    "input_text": "Hospital requests emergency delivery of medical gloves within 24 hours due to stockout.",
+    "low_confidence_flag": false
+  },
+  {
+    "event": {
+      "event_id": "cba67de3-3ce2-4173-abda-6d25df7399cf",
+      "event_type": "UrgentOrder",
+      "affected_goods": [
+        "headphones"
+      ],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 50,
+      "estimated_business_impact": "Medium",
+      "recommended_actions": [
+        "Contact requestor to clarify delivery location and any other details",
+        "Expedite shipment once location is confirmed"
+      ],
+      "confidence_score": 0.6,
+      "summary": "Urgent request to move headphones, but delivery location is missing.",
+      "additional_notes": "Need to confirm delivery destination before processing the order.",
+      "timestamp": "2026-01-19T10:07:19.113979+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 1860,
+    "expected_event_type": "UrgentOrder",
+    "input_text": "Need some headphones moved somewhere, ASAP!!! .",
+    "low_confidence_flag": true
+  },
+  {
+    "event": {
+      "event_id": "c08cdaab-49ea-4b64-9c64-fb524474364e",
+      "event_type": "UrgentOrder",
+      "affected_goods": [
+        "coffee machines"
+      ],
+      "locations": [],
+      "urgency": "High",
+      "risk_score": 80,
+      "estimated_business_impact": "High",
+      "recommended_actions": [
+        "Confirm order details with marketing team",
+        "Prioritize production and shipping to meet weekend promotion deadline"
+      ],
+      "confidence_score": 0.8,
+      "summary": "Urgent order for 2,000 coffee machines needed before weekend promotion.",
+      "additional_notes": "",
+      "timestamp": "2026-01-19T10:07:21.474650+00:00"
+    },
+    "model": "anthropic.claude-3-haiku-20240307-v1:0",
+    "processing_time_ms": 1745,
+    "expected_event_type": "UrgentOrder",
+    "input_text": "Marketing needs 2,000 coffee machines replenished before weekend promotion.",
+    "low_confidence_flag": false
+  }
+]
