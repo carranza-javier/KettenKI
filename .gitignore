@@ -221,3 +221,6 @@ crash.log
 # Lambda package zip
 aws_lambda/lambda_package.zip
 aws_lambda/venv/
+
+# Ignore test results
+/results/
