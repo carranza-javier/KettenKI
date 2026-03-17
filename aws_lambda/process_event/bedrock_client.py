@@ -15,12 +15,18 @@ class BedrockClient:
 
     def __init__(self, model_id: str = MODEL_ID):
         self.model_id = model_id
-        self.client = boto3.client("bedrock-runtime")
+        self._client = None  # not instantiated until first real call
+
+    def _get_client(self):
+        """Lazily instantiate the Bedrock client on first use."""
+        if self._client is None:
+            self._client = boto3.client("bedrock-runtime")
+        return self._client
 
     def call_model(self, prompt: str) -> str:
         """Call Bedrock model and return raw text response"""
         try:
-            response = self.client.invoke_model(
+            response = self._get_client().invoke_model(
                 modelId=self.model_id,
                 contentType="application/json",
                 accept="application/json",
