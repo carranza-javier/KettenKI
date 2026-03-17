@@ -29,4 +29,4 @@ MAX_TOKENS = int(os.getenv("MAX_TOKENS", "1024"))
 TEMPERATURE = float(os.getenv("TEMPERATURE", "0"))
 
 # Confidence threshold to flag low-confidence events
-CONFIDENCE_THRESHOLD = 0.7
+CONFIDENCE_THRESHOLD = 0.5
