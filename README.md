@@ -13,8 +13,8 @@ It processes human reports, emails, tickets, or internal messages describing inc
    - Each output includes `urgency`, `risk_score`, `recommended_actions`, and `estimated_business_impact`.
 
 2. **Complete cloud pipeline**
-   - Serverless architecture using Lambda + Bedrock Runtime + S3 + Athena + QuickSight.
-   - Demonstrates practical experience in building cloud-based AI solutions and dashboards on AWS.
+   - Serverless architecture using Lambda + Bedrock Runtime + S3 + Athena.
+   - Demonstrates practical experience in building cloud-based AI solutions on AWS.
 
 3. **Scalability and robustness**
    - Handles messy inputs from multiple sources (emails, tickets, field reports).
@@ -26,6 +26,19 @@ It processes human reports, emails, tickets, or internal messages describing inc
 
 ## Pipeline Overview
 Human Input → **API Gateway** → **Lambda + Bedrock** → JSON Output → **S3** → **Athena / QuickSight**
+
+## CI/CD – Automated Quality Gate
+
+Every pull request to `main` triggers an automated pipeline via **GitHub Actions** that runs the full unit test suite before any merge is allowed.
+
+- **8 unit tests** covering all event types (`LogisticsDisruption`, `SupplierIncident`, `Rerouting`, `UrgentOrder`) and edge cases for the confidence score threshold.
+- **Zero AWS cost** — tests run entirely with mocks, no real Bedrock or Lambda calls.
+- **Merge is blocked** if any test fails, ensuring `main` is always in a deployable state.
+- **72% code coverage** reported on every run.
+
+```
+Push / PR → GitHub Actions → pytest (unit tests, mocked) → ✅ merge allowed / ❌ merge blocked
+```
 
 ## Documentation
 - [Dataset](docs/Dataset.md) – Full dataset with 20 realistic examples and reference JSON outputs.
@@ -42,4 +55,3 @@ Human Input → **API Gateway** → **Lambda + Bedrock** → JSON Output → **S
 
 ## License
 This project is licensed under the MIT License – see the LICENSE file for details.
-
